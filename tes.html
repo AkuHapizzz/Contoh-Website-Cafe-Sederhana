@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Brew Haven</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .menu-category {
+            display: none;
+        }
+        .menu-category.active {
+            display: block;
+        }
+        .menu-tab.active {
+            color: #b45309;
+            border-bottom: 2px solid #b45309;
+        }
+    </style>
+</head>
+<body class="font-sans text-black">
+    <!-- Navigation -->
+    <nav class="bg-amber-900 text-amber-50 shadow-lg fixed w-full z-10 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold hover:text-amber-200 transition-colors duration-300">
+                <span class="text-amber-300">Brew</span> Haven
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Our Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-btn">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-amber-800 px-6 py-4" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-amber-200 transition-colors">Home</a>
+            <a href="products.html" class="block py-2 hover:text-amber-200 transition-colors active">Our Products</a>
+            <a href="contact.html" class="block py-2 hover:text-amber-200 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-amber-900 to-amber-700 text-black">
+        <div class="container mx-auto text-center animate-fadeIn">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Produk <span class="text-amber-300">Ngopi Yuk</span></h1>
+            <p class="text-xl max-w-2xl mx-auto">Discover our handcrafted beverages made with premium ingredients and served with care.</p>
+        </div>
+    </section>
+
+    <!-- Menu Tabs -->
+    <section class="py-12 px-6 bg-amber-50">
+        <div class="container mx-auto">
+            <div class="flex flex-wrap justify-center mb-12" id="menu-tabs-container">
+                <button class="menu-tab active px-6 py-3 font-bold text-amber-900" onclick="showCategory('coffee')">
+                    Coffee
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('tea')">
+                    Tea
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('pastries')">
+                    Pastries
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('specialty')">
+                    Specialty Drinks
+                </button>
+            </div>
+
+            <!-- Coffee Menu -->
+            <div class="menu-category active" id="coffee">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Coffee Selection</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Expresno" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Expresno</h3>
+                                <p class="text-gray-600 mb-2">Rich, concentrated coffee with a golden cumin.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.50</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Cold Brew" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Cold Brew</h3>
+                                <p class="text-gray-600 mb-2">Smooth, refreshing cold brewed for 18 hours.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$4.00</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Capoucino" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Capoucino</h3>
+                                <p class="text-gray-600 mb-2">Perfect balance of espresso, steamed milk and bean.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$4.50</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Americano" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Americano</h3>
+                                <p class="text-gray-600 mb-2">Espresso diluted with hot water for a chocolate taste.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.75</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tea Menu -->
+            <div class="menu-category" id="tea">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Tea Selection</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Green Tea" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Green Tea</h3>
+                                <p class="text-gray-600 mb-2">Refreshing and antioxidant-rich green tea.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.25</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Chamomile" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Chamomile</h3>
+                                <p class="text-gray-600 mb-2">Soothing herbal tea perfect for relaxation.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.50</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pastries Menu -->
+            <div class="menu-category" id="pastries">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Pastries & Snacks</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1558822887-1c6f8f9a9b7a?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Croissant" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Butter Croissant</h3>
+                                <p class="text-gray-600 mb-2">Flaky, buttery French pastry.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.25</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1563729785-e97a9e8a37a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Muffin" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Blueberry Muffin</h3>
+                                <p class="text-gray-600 mb-2">Moist muffin packed with fresh blueberries.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$3.50</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specialty Drinks Menu -->
+            <div class="menu-category" id="specialty">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Specialty Drinks</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Caramel Macchiato" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Caramel Macchiato</h3>
+                                <p class="text-gray-600 mb-2">Espresso with vanilla syrup, steamed milk and caramel drizzle.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$5.00</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Pumpkin Spice Latte" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Pumpkin Spice Latte</h3>
+                                <p class="text-gray-600 mb-2">Seasonal favorite with pumpkin and spice flavors.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">$5.50</span>
+                                    <button class="add-to-cart bg-amber-600 hover:bg-amber-700 text-white px-3 py-1 rounded-full text-sm transition-colors duration-300">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function showCategory(categoryId) {
+            // Hide all menu categories
+            document.querySelectorAll('.menu-category').forEach(category => {
+                category.classList.remove('active');
+            });
+            
+            // Show selected category
+            document.getElementById(categoryId).classList.add('active');
+            
+            // Update active tab styling
+            document.querySelectorAll('.menu-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Find the button that was clicked and add active class
+            const tabs = document.querySelectorAll('.menu-tab');
+            tabs.forEach(tab => {
+                if (tab.textContent.trim().toLowerCase() === categoryId || 
+                    (categoryId === 'specialty' && tab.textContent.trim().toLowerCase().includes('specialty'))) {
+                    tab.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

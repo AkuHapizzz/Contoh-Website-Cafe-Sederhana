@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Ngopi Yuk</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .menu-category {
+            display: none;
+        }
+        .menu-category.active {
+            display: block;
+        }
+        .menu-tab.active {
+            color: #b45309;
+            border-bottom: 2px solid #b45309;
+        }
+    </style>
+</head>
+<body class="font-sans text-black">
+    <!-- Navigation -->
+    <nav class="bg-amber-900 text-amber-50 shadow-lg fixed w-full z-10 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold hover:text-amber-200 transition-colors duration-300">
+                <span class="text-amber-300">Ngopi</span> Yuk
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Our Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-btn">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-amber-800 px-6 py-4" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-amber-200 transition-colors">Home</a>
+            <a href="products.html" class="block py-2 hover:text-amber-200 transition-colors active">Our Products</a>
+            <a href="contact.html" class="block py-2 hover:text-amber-200 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-amber-900 to-amber-700 text-black">
+        <div class="container mx-auto text-center animate-fadeIn">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Produk <span class="text-amber-300">Ngopi Yuk</span></h1>
+            <p class="text-xl max-w-2xl mx-auto">Dapat didapatkan dari ngopi bersama teman / keluarga tercinta, Masih ragu sama Ngopi Yuk?</p>
+        </div>
+    </section>
+
+    <!-- Menu Tabs -->
+    <section class="py-12 px-6 bg-amber-50">
+        <div class="container mx-auto">
+            <div class="flex flex-wrap justify-center mb-12" id="menu-tabs-container">
+                <button class="menu-tab active px-6 py-3 font-bold text-amber-900" onclick="showCategory('coffee')">
+                    Coffee
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('tea')">
+                    Tea
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('pastries')">
+                    Pastries
+                </button>
+                <button class="menu-tab px-6 py-3 font-bold text-amber-900 hover:text-amber-700" onclick="showCategory('specialty')">
+                    Specialty Drinks
+                </button>
+            </div>
+
+            <!-- Coffee Menu -->
+            <div class="menu-category active" id="coffee">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Coffee Selection</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/espresso.jpg" 
+                                 alt="Expresno" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Espresso</h3>
+                                <p class="text-gray-600 mb-2">Minuman kopi pekat berukuran kecil namun penuh karakter. Diseduh dengan tekanan tinggi, espresso menghadirkan rasa kuat, pahit, dan aroma yang tajam — dasar dari semua minuman kopi klasik.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 18.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/americano.jpg" 
+                                 alt="Cold Brew" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Americano</h3>
+                                <p class="text-gray-600 mb-2">Campuran espresso dan air panas yang menciptakan rasa kopi yang halus, tidak sepekat espresso, tapi tetap terasa kuat. Cocok untuk yang suka kopi tanpa susu.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 18.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/latte.jpg" 
+                                 alt="Capoucino" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Latte</h3>
+                                <p class="text-gray-600 mb-2">Perpaduan espresso dan susu panas dengan lapisan foam tipis di atasnya. Tekstur yang halus dengan rasa kopi yang ringan, sangat cocok untuk dinikmati kapan saja.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 20.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/capuccino.jpg" 
+                                 alt="Americano" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Capuccino</h3>
+                                <p class="text-gray-600 mb-2">Perpaduan sempurna antara espresso, susu panas, dan busa susu yang tebal. Rasanya kaya, berbusa lembut di atas, dan tetap mempertahankan karakter kopi yang kuat. Ideal untuk kamu yang suka sensasi creamy tanpa kehilangan rasa kopi yang khas.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 20.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/espresso.jpg" 
+                                 alt="Expresno" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Ice Espresso</h3>
+                                <p class="text-gray-600 mb-2">Minuman kopi pekat berukuran kecil namun penuh karakter. Diseduh dengan tekanan tinggi, espresso menghadirkan rasa kuat, pahit, dan aroma yang tajam — dasar dari semua minuman kopi klasik.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 19.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 6 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/americano.jpg" 
+                                 alt="Cold Brew" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Ice Americano</h3>
+                                <p class="text-gray-600 mb-2">Campuran espresso dan air dingin yang menciptakan rasa kopi yang halus, tidak sepekat espresso, tapi tetap terasa kuat. Cocok untuk yang suka kopi tanpa susu.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 19.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 7 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/latte.jpg" 
+                                 alt="Capoucino" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Vanilla Latte</h3>
+                                <p class="text-gray-600 mb-2">Perpaduan espresso dan susu panas dengan lapisan foam tipis di atasnya. Tekstur yang halus dengan rasa kopi yang ringan, sangat cocok untuk dinikmati kapan saja.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 20.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 8 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/capuccino.jpg" 
+                                 alt="Americano" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Caramel Latte</h3>
+                                <p class="text-gray-600 mb-2">Perpaduan sempurna antara espresso, susu panas, dan busa susu yang tebal. Rasanya kaya, berbusa lembut di atas, dan tetap mempertahankan karakter kopi yang kuat. Ideal untuk kamu yang suka sensasi creamy tanpa kehilangan rasa kopi yang khas.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 20.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Tea Menu -->
+            <div class="menu-category" id="tea">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Tea Selection</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/lemontea.jpg" 
+                                 alt="Green Tea" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Lemon Tea</h3>
+                                <p class="text-gray-600 mb-2">Segar, asam, menyegarkan Teh hitam dengan perasan lemon segar yang memberi sensasi asam-manis yang menyejukkan. Cocok untuk menemani hari yang panas atau jadi penyegar di sela aktivitas.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 10.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/lecitea.jpg" 
+                                 alt="Chamomile" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Lychee tea</h3>
+                                <p class="text-gray-600 mb-2">Manis buah leci, aroma menggoda. Teh ringan berpadu dengan manisnya buah leci yang tropikal. Dihidangkan dingin, bikin tenggorokan langsung adem dan mood naik!</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 10.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/milktea.jpg" 
+                                 alt="Green Tea" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Milk Tea</h3>
+                                <p class="text-gray-600 mb-2">Lembut, manis, creamy. Kombinasi teh dan susu dengan takaran pas yang menghasilkan rasa manis lembut. Bisa dinikmati polos atau ditambah topping seperti boba, grass jelly, atau puding.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/thaitea.jpg" 
+                                 alt="Chamomile" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Thai Tea</h3>
+                                <p class="text-gray-600 mb-2">Eksotis dan kaya rasa. Teh khas Thailand berwarna oranye terang dengan rasa manis, creamy, dan sedikit rempah. Penuh karakter dan cocok untuk kamu yang ingin minuman beda dari yang lain.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/milktea.jpg" 
+                                 alt="Green Tea" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Vanilla Ice Tea</h3>
+                                <p class="text-gray-600 mb-2">Manis, lembut, dan dingin menyegarkan. Perpaduan teh dingin dan aroma vanilla yang khas. Rasa ringan namun punya sentuhan manis lembut yang cocok dinikmati kapan saja.    </p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 6 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/thaitea.jpg" 
+                                 alt="Chamomile" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Pretea Girl</h3>
+                                <p class="text-gray-600 mb-2">Warna cantik, rasa manis dan segar. Minuman teh kekinian dengan perpaduan buah atau sirup tropis, tampil menawan dan feminin. Cocok buat kamu yang suka minuman yang estetik dan menyenangkan!</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Pastries Menu -->
+            <div class="menu-category" id="pastries">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Pastries & Snacks</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/butter crossaint.webp" 
+                                 alt="Croissant" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Butter Croissant</h3>
+                                <p class="text-gray-600 mb-2">Kue pastri Prancis yang renyah dan bermentega.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="assets/images/Blueberry Muffin.jpg" 
+                                 alt="Muffin" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Blueberry Muffin</h3>
+                                <p class="text-gray-600 mb-2">Muffin lembut yang dipenuhi dengan blueberry segar.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specialty Drinks Menu -->
+            <div class="menu-category" id="specialty">
+                <h2 class="text-2xl font-bold mb-8 text-amber-900 border-b pb-2">Specialty Drinks</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Caramel Macchiato" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Caramel Macchiato</h3>
+                                <p class="text-gray-600 mb-2">Espresso dengan sirup vanila, susu kukus, dan saus karamel.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 15.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item-card bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="flex items-start">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                                 alt="Pumpkin Spice Latte" 
+                                 class="w-24 h-24 object-cover rounded-lg mr-6">
+                            <div>
+                                <h3 class="text-xl font-bold text-amber-900">Pumpkin Spice Latte</h3>
+                                <p class="text-gray-600 mb-2">Hidangan favorit musiman dengan rasa labu dan rempah-rempah.</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-amber-700">Rp. 16.000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coffee Beans Section -->
+    <section class="py-20 px-6 bg-amber-100">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16 text-amber-900">Our <span class="text-amber-600">Coffee Beans</span></h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bean-card bg-white p-8 rounded-lg shadow-lg text-center transform hover:scale-105 transition-transform duration-500">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                             alt="Colombian" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-amber-900">Colombian Supremo</h3>
+                    <p class="text-gray-600 mb-4">Panggang sedang dengan aroma karamel dan kacang.</p>
+                    <span class="inline-block bg-amber-200 text-amber-800 px-4 py-1 rounded-full text-sm font-semibold">Rp. 54.000/0.1kg</span>
+                </div>
+                <div class="bean-card bg-white p-8 rounded-lg shadow-lg text-center transform hover:scale-105 transition-transform duration-500">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                             alt="Ethiopian" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-amber-900">Ethiopian Yirgacheffe</h3>
+                    <p class="text-gray-600 mb-4">Panggang ringan dengan aroma bunga dan jeruk.</p>
+                    <span class="inline-block bg-amber-200 text-amber-800 px-4 py-1 rounded-full text-sm font-semibold">Rp. 50.000/0.1kg</span>
+                </div>
+                <div class="bean-card bg-white p-8 rounded-lg shadow-lg text-center transform hover:scale-105 transition-transform duration-500">
+                    <div class="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" 
+                             alt="Sumatra" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-amber-900">Sumatra Mandheling</h3>
+                    <p class="text-gray-600 mb-4">Sangrai gelap dengan cita rasa earthy dan pedas.</p>
+                    <span class="inline-block bg-amber-200 text-amber-800 px-4 py-1 rounded-full text-sm font-semibold">Rp. 78.000/0.1kg</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function showCategory(categoryId) {
+            // Hide all menu categories
+            document.querySelectorAll('.menu-category').forEach(category => {
+                category.classList.remove('active');
+            });
+            
+            // Show selected category
+            document.getElementById(categoryId).classList.add('active');
+            
+            // Update active tab styling
+            document.querySelectorAll('.menu-tab').forEach(tab => {
+                tab.classList.remove('active');
+                if (tab.textContent.trim().toLowerCase() === categoryId || 
+                    (categoryId === 'specialty' && tab.textContent.trim().toLowerCase().includes('specialty'))) {
+                    tab.classList.add('active');
+                }
+            });
+        }
+
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

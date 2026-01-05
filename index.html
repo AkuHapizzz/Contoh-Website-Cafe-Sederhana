@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngopi Yuk | Premium Coffee Experience</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color: #FAF7F0;" class="font-sans text-black ">
+    <!-- Navigation -->
+    <nav class="shadow-lg fixed w-full z-10 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold hover:text-amber-200 transition-colors duration-300">
+                <span class="text-amber-300">Ngopi</span> Yuk 
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Our Products</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-btn">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-amber-800 px-6 py-4" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-amber-200 transition-colors">Home</a>
+            <a href="products.html" class="block py-2 hover:text-amber-200 transition-colors">Our Products</a>
+            <a href="contact.html" class="block py-2 hover:text-amber-200 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-amber-900 to-amber-700 text-black">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 animate-fadeInLeft">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Pengalaman <span class="text-amber-300">Ngopi</span> Terbaik</h1>
+                <p class="text-xl mb-8">"Ngopi Yuk" adalah pengalaman minum kopi yang lebih dari sekadar kafein. Kami menyajikan berbagai varian kopi pilihan dari klasik seperti Cappuccino dan Americano, hingga kreasi kekinian yang menggoda selera.
+                Setiap cangkir diracik dari biji kopi berkualitas, dipadukan dengan teknik seduh terbaik, dan disajikan dengan sentuhan rasa lokal maupun modern. Cocok untuk teman kerja, ngobrol santai, atau sekadar me time.
+                Ngopi Yuk — Karena setiap obrolan enaknya dimulai dengan kopi.</p>
+                <div class="flex space-x-4">
+                    <a href="products.html" class="bg-amber-400 hover:bg-amber-300 text-amber-900 font-bold py-3 px-6 rounded-lg transition-all hover:scale-105 transform duration-300 shadow-lg">
+                        Our Menu
+                    </a>
+                    <a href="contact.html" class="border-2 border-amber-300 hover:bg-amber-300 hover:text-amber-900 text-amber-300 font-bold py-3 px-6 rounded-lg transition-all hover:scale-105 transform duration-300">
+                        Visit Us
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 animate-fadeInRight ml-20">
+                <img src="assets/images/cafe-di-surabaya.jpg" 
+                     alt="Premium Coffee" 
+                     class="rounded-lg shadow-2xl transform hover:rotate-1 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="py-20 px-6 bg-amber-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16 text-amber-900">Kenapa memilih <span class="text-amber-600">Ngopi Yuk ?</span></h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="feature-card p-6 rounded-lg bg-white shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-amber-600 mb-4 text-4xl">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-amber-900">Kualitas Kopi Terbaik</h3>
+                    <p class="text-gray-600">Kopi diambil dengan memetik langsung dari kebun kopi lalu dipilah untuk mencari biji kopi yang terbaik agar mendapat sensasi yang pas. </p>
+                </div>
+                <div class="feature-card p-6 rounded-lg bg-white shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-amber-600 mb-4 text-4xl">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-amber-900">Dibuat dengan Cinta</h3>
+                    <p class="text-gray-600">Kopi dibuat dengan perasaan agar customer merasakan kepuasan yang sungguh nikmat.</p>
+                </div>
+                <div class="feature-card p-6 rounded-lg bg-white shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-amber-600 mb-4 text-4xl">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-amber-900">Tempat yang Nyaman</h3>
+                    <p class="text-gray-600">Tempat yang nyaman dengan lampu ala ala yang sangat cocok buat kamu yang suka foto-foto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Items -->
+    <section class="py-20 px-6 bg-amber-100">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16 text-amber-900">Produk <span class="text-amber-600">Terbaik</span></h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="assets/images/americano.jpg" 
+                         alt="Espresso" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-900">Americano</h3>
+                        <p class="text-gray-600 mb-4">Kopi yang kaya dan pekat dengan crema keemasan.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-amber-700">Rp. 18.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="assets/images/latte.jpg" 
+                         alt="milktea" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-900">Latte</h3>
+                        <p class="text-gray-600 mb-4">Keseimbangan sempurna antara espresso, susu kukus, dan busa.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-amber-700">Rp. 20.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="assets/images/capuccino2.jpg" 
+                         alt="capuccino" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-amber-900">Capuccino</h3>
+                        <p class="text-gray-600 mb-4">Halus, menyegarkan, diseduh dingin selama 18 jam.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-amber-700">Rp. 20.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="products.html" class="inline-block bg-amber-700 hover:bg-amber-800 text-black font-bold py-3 px-8 rounded-full transition-all hover:scale-105 transform duration-300 shadow-lg">
+                    View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-6 bg-amber-900 text-black">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">Testimoni dari pelanggan tercinta Ngopi Yuk</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial p-6 bg-amber-800 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="assets/images/testi1.jpg" 
+                             alt="Customer" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Nayla Azzahra </h4>
+                            <div class="flex text-amber-300">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"Tempat terbaik untuk nongkrong, buat nugas, kopi yang worth it, enak polll."</p>
+                </div>
+                <div class="testimonial p-6 bg-amber-800 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="assets/images/testi2.png" 
+                             alt="Customer" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Elvano</h4>
+                            <div class="flex text-amber-300">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"Pernah kesana bareng temen dengan tempat yang menarik, kopi yang enak, harga pelajar mantull."</p>
+                </div>
+                <div class="testimonial p-6 bg-amber-800 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="assets/images/testi3.jpeg" 
+                             alt="Customer" 
+                             class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sheila Hana</h4>
+                            <div class="flex text-amber-300">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"Aku suka disini karena tempat yang pw, buat aku yang suka ngerjain tugas berjam jam."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 px-6 bg-amber-600 text-black">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl font-bold mb-6">Join Member Ngopi Yuk</span></h2>
+            <p class="mb-8 text-xl">Dapatkan info menarik dari kami dan juga diskon terbaru</p>
+            <form class="flex flex-col md:flex-row gap-4 justify-center">
+                <input type="email" placeholder="kirim emailmu disini" 
+                       class="px-6 py-3 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-900 w-full md:w-96">
+                <button type="submit" 
+                        class="bg-amber-900 hover:bg-amber-800 text-white font-bold px-8 py-3 rounded-full transition-colors duration-300 transform hover:scale-105">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+<!-- Footer -->
+    <footer style="background-color: #8d493a;" class="bg-amber-900 text-amber-100 py-12 px-6 text-white">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-amber-300">Ngopi Yuk</h3>
+                    <p class="mb-4">Pengalaman minum kopi premium sejak 2025. Kami bersemangat untuk menyatukan orang-orang sambil menikmati kopi nikmat.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-amber-100 hover:text-amber-300 text-xl transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-amber-100 hover:text-amber-300 text-xl transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-amber-100 hover:text-amber-300 text-xl transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-amber-300">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-amber-300 transition-colors duration-300">Home</a></li>
+                        <li><a href="products.html" class="hover:text-amber-300 transition-colors duration-300">Our Products</a></li>
+                        <li><a href="contact.html" class="hover:text-amber-300 transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-amber-300">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3 text-amber-300"></i>
+                            <span>Jl. Sudirman No.03 Nganjuk, Jawa Timur, Indonesia</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-amber-300"></i>
+                            <span>+62 89502391355</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-amber-300"></i>
+                            <span>ngopiyuk@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-amber-300">Hours</h4>
+                    <ul class="space-y-2">
+                        <li class="flex justify-between">
+                            <span>Monday - Friday</span>
+                            <span>7am - 8pm</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Saturday</span>
+                            <span>8am - 9pm</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sunday</span>
+                            <span>8am - 6pm</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-amber-800 mt-12 pt-8 text-center">
+                <p>&copy; 2025 Ngopi Yuk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
